@@ -37,7 +37,6 @@ Role Of Internet Components in WhatsApp Communication :
 Several internet components work together to make WhatsApp communication possible.
 
 1. Client(User's device):
-
  A clients is a device or application used to access internet services. In WhatsApp, Smartsphone, tablets, and computers acts as clients. The WhatsApp application allows users to send and receives messages, images, videos, and calls.
 
 2. Server: 
